@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timer</title>
+
+    <link rel="stylesheet" href="timercss0.css">
+</head>
+<body>
+    <div id="timerbox">  
+        <button id="b1s">-</button>
+        <div id="box1">
+            <h1 id="hours">00</h1>
+        </div>
+        <button id="b1a">+</button>
+        
+        <h1 id="c1">:</h1>
+        
+        <button id="b2s">-</button>
+        <div id="box2">
+            <h1 id="minutes">00</h1>
+        </div>
+        <button id="b2a">+</button>
+        
+        <h1 id="c2">:</h1>
+        
+        <button id="b3s">-</button>
+        <div id="box3">
+            <h1 id="seconds">00</h1>
+        </div>
+        <button id="b3a">+</button>
+    </div>
+    <div id="buttons">
+        <button id="start">Start</button>
+        <button id="reset">Reset</button>
+        <button id="pause">Pause</button>
+        <button onclick="toggleFullScreen()", id="fsbtn">FS</button>
+    </div>
+
+
+</body>
+<script src="timer.js"></script>
+</html>

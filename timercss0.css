@@ -1,0 +1,238 @@
+body{
+    background-image: url('back2.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#timerbox{
+    margin-top: 150px;
+    width: 600px;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    user-select: none;
+    border: 1px solid rgba(240, 248, 255, 0.300);
+    backdrop-filter: blur(1rem);
+    border-radius: 30px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.300);
+    transition: 100ms;
+}
+#box1,
+#box2,
+#box3{
+    border: 1px solid rgba(240, 248, 255, 0.300);
+    width: 150px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: aliceblue;
+    font-size: 6cap;
+    border-radius: 30px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.300);
+    transition: 500ms;
+}
+#c1,
+#c2{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 12cap;
+    color: aliceblue;
+    text-shadow: 0px 0px 20px rgba(0, 0, 0, 0.500);
+}
+#b1s,
+#b2s,
+#b3s,
+#b1a,
+#b2a,
+#b3a{
+    position: absolute;
+    width: 100px;
+    height: 38px;
+    border-radius: 30px;
+    border: 1px solid rgb(240, 248, 255, 0.300);
+    background-color: rgba(240, 248, 255, 0);
+    color: rgba(240, 248, 255, 0.300);
+    font-size: 3cap;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    transition: 100ms;
+}
+#b1s{top: 30px; left: 60px;}
+#b1a{ top: 280px; left: 60px;}
+#b2s{top: 30px; left: 250px;}
+#b2a{ top: 280px; left: 250px;}
+#b3s{top: 30px; left: 435px;}
+#b3a{ top: 280px; left: 435px;}
+
+#timerbox:hover {
+    height: 350px;
+    margin-top: 70px;
+}
+
+#timerbox:hover #b1s,
+#timerbox:hover #b2s,
+#timerbox:hover #b3s,
+#timerbox:hover #b1a,
+#timerbox:hover #b2a,
+#timerbox:hover #b3a {
+    display: flex;
+}
+        
+#b1s:hover,
+#b1a:hover,
+#b2s:hover,
+#b2a:hover,
+#b3s:hover,
+#b3a:hover{
+    border: 3px solid rgba(240, 248, 255, 0.300);
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.300);
+    color: rgba(240, 248, 255);
+}
+#b1s:active,
+#b1a:active,
+#b2s:active,
+#b2a:active,
+#b3s:active,
+#b3a:active{
+    background-color: rgba(240, 248, 255, 0.729);    
+}
+
+#buttons{
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    top: 450px;
+    gap: 50px;
+}
+#start{
+    border: 1px solid rgba(240, 248, 255, 0.300);
+    background-color: rgba(240, 248, 255, 0.300);
+    width: 200px;
+    height: 50px;
+    border-radius: 30px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.300);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 3cap;
+    color: aliceblue;
+    text-shadow: 0px 0px 10px rgba(0, 0, 0, 0.300);
+    transition: 200ms;
+    user-select: none;   
+}
+#pause{
+    border: 1px solid rgba(240, 248, 255, 0.300);
+    background-color: rgba(240, 248, 255, 0.300);
+    width: 200px;
+    height: 50px; 
+    border-radius: 30px;   
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.300);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 3cap;
+    color: aliceblue;
+    text-shadow: 0px 0px 10px rgba(0, 0, 0, 0.300); 
+    transition: 200ms; 
+    user-select: none;   
+         
+}
+#reset{
+    border: 1px solid rgba(240, 248, 255, 0.300);
+    background-color: rgba(240, 248, 255, 0.300);
+    width: 100px;
+    height: 50px; 
+    border-radius: 30px;   
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.300); 
+    transition: 200ms; 
+    user-select: none;  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 3cap;
+    color: aliceblue;
+    text-shadow: 0px 0px 10px rgba(0, 0, 0, 0.300);
+         
+}
+
+#fsbtn{
+    position: absolute;
+    top: -292px;
+    left: 620px;
+    border: 1px solid rgba(240, 248, 255, 0.300);
+    background-color: rgba(240, 248, 255, 0.300);
+    width: 50px;
+    height: 50px; 
+    border-radius: 30px;   
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.300); 
+    transition: 200ms; 
+    user-select: none;  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 3cap;
+    color: aliceblue;
+    text-shadow: 0px 0px 10px rgba(0, 0, 0, 0.300);
+}
+
+#start:hover,
+#pause:hover,
+#reset:hover{
+    background-color:  rgba(240, 248, 255, 0.500);
+    scale: 1.1;
+}
+#start:active,
+#pause:active,
+#reset:active{
+    background-color:  rgba(240, 248, 255, 0.500);
+    scale: 0.9;
+}
+
+@keyframes Glow {
+    1%{
+        box-shadow: 0px 0px 10px rgba(240, 248, 255, 0);
+        border: 1px solid aliceblue;
+    }
+    50%{
+        box-shadow: 0px 0px 30px rgba(240, 248, 255);
+        border: 10px solid aliceblue;
+    }
+    10%{
+        box-shadow: 0px 0px 10px rgba(240, 248, 255, 0);
+        border: 1px solid aliceblue;
+    }
+}
+
+
+
+@media (max-width: 600px){
+    
+    #timerbox{
+        scale: 0.6;
+    }
+    #buttons{
+        top: 370px;
+        scale: 0.6;
+    }
+    #start,
+    #pause,
+    #reset{
+        scale: 0.6;
+    }
+    #fsbtn{
+        top:-600px;
+        left: 550px;
+    }
+
+    #start:hover,
+    #pause:hover,
+    #reset:hover{
+        background-color:  rgba(240, 248, 255, 0.500);
+        scale: 1;
+    }
+    #start:active,
+    #pause:active,
+    #reset:active{
+        background-color:  rgba(240, 248, 255, 0.500);
+        scale: 0.9;
+    }
+}
